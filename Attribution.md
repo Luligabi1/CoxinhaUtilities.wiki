@@ -20,5 +20,5 @@ As said on the mod's description, all of this mod's content is unoriginal and co
 
 ## [Cooking for Blockheads](https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads) by [BlayTheNinth](https://www.curseforge.com/members/blaytheninth)
 
-* Carbon copy of the [Sink (with the infinite water setting enabled)](https://ftb.fandom.com/wiki/Sink_(Cooking_for_Blockheads), renamed to **Granny's Sink**.
+* Carbon copy of the [Sink (with the infinite water setting enabled)](https://ftb.fandom.com/wiki/Sink_(Cooking_for_Blockheads)), renamed to **Granny's Sink**.
 
