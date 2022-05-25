@@ -1,6 +1,6 @@
 As said on the mod's description, all of this mod's content is unoriginal and could only exist due to the previous work of others. As such, this page is dedicated to attributing where the idea came from. Attribution is given to either the first mod I, Luligabi1, seen the feature on or the mod its behavior is most similar to Coxinha Utilities'.
 
-**Last Updated:** May 7th, 2022 (version 1.2+1.18.2)
+**Last Updated:** May 25th, 2022 (version 1.3+1.18.2)
 
 
 ## [Thermal Expansion](https://www.curseforge.com/minecraft/mc-mods/thermal-expansion) by [TeamCoFH](https://www.curseforge.com/members/teamcofh)
@@ -22,6 +22,10 @@ As said on the mod's description, all of this mod's content is unoriginal and co
 
 ## [Extra Utilities 2](https://www.curseforge.com/minecraft/mc-mods/extra-utilities) by [rwtema](https://www.curseforge.com/members/rwtema)
 
+* Carbon copy of the [Ender Lily](https://ftb.fandom.com/wiki/Ender_Lilly_(Extra_Utilities_2)), renamed to **Ender Orchid**.
+
 * Carbon copy of the [Trash Can (Fluid)](https://ftb.fandom.com/wiki/Trash_Can_(Fluid)), renamed to **Fluid Trash Can**;
 * Carbon copy of the [Trash Can (Energy)](https://ftbwiki.org/Trash_Can_(Energy)), renamed to **Energy Trash Can**.
+
+
 
