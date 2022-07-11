@@ -9,13 +9,13 @@ As said on the mod's description, all of this mod's content is unoriginal and co
 
 ## [Tinker's Construct 2](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct) by [mDyo](https://www.curseforge.com/members/mdiyo)
 
-* Carbon copy of the mod's **Wooden Hopper**.
+* Carbon copy of the mod's **Wooden Hopper**;
 * Carbon copy of the mod's [Drying Rack](https://tinkers-construct.fandom.com/wiki/Drying_Rack).
 
 ## [Mekanism](https://www.curseforge.com/minecraft/mc-mods/mekanism) by [bradyaidanc](https://www.curseforge.com/members/bradyaidanc)
 
-* Inspiration for all **Portable Tank** tiers via the [tanks of same name](https://wiki.aidancbrady.com/wiki/Portable_Tank).
-* Carbon copy of the mod's [Cardboard Box](https://ftbwiki.org/Cardboard_Box_(Mekanism))
+* Inspiration for all **Portable Tank** tiers via the [tanks of same name](https://wiki.aidancbrady.com/wiki/Portable_Tank);
+* Carbon copy of the mod's [Cardboard Box](https://ftbwiki.org/Cardboard_Box_(Mekanism)).
 
 ## [Cooking for Blockheads](https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads) by [BlayTheNinth](https://www.curseforge.com/members/blaytheninth)
 
