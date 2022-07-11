@@ -1,6 +1,6 @@
 As said on the mod's description, all of this mod's content is unoriginal and could only exist due to the previous work of others. As such, this page is dedicated to attributing where the idea came from. Attribution is given to either the first mod I, Luligabi1, seen the feature on or the mod its behavior is most similar to Coxinha Utilities'.
 
-**Last Updated:** May 25th, 2022 (version 1.3+1.18.2)
+**Last Updated:** July 11th, 2022 (version 1.4+1.18.2)
 
 
 ## [Thermal Expansion](https://www.curseforge.com/minecraft/mc-mods/thermal-expansion) by [TeamCoFH](https://www.curseforge.com/members/teamcofh)
@@ -15,6 +15,7 @@ As said on the mod's description, all of this mod's content is unoriginal and co
 ## [Mekanism](https://www.curseforge.com/minecraft/mc-mods/mekanism) by [bradyaidanc](https://www.curseforge.com/members/bradyaidanc)
 
 * Inspiration for all **Portable Tank** tiers via the [tanks of same name](https://wiki.aidancbrady.com/wiki/Portable_Tank).
+* Carbon copy of the mod's [Cardboard Box](https://ftbwiki.org/Cardboard_Box_(Mekanism))
 
 ## [Cooking for Blockheads](https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads) by [BlayTheNinth](https://www.curseforge.com/members/blaytheninth)
 
