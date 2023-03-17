@@ -1,4 +1,4 @@
-As said on the mod's description, all of this mod's content is unoriginal and could only exist due to the previous work of others. As such, this page is dedicated to attributing where the idea came from. Attribution is given to either the first mod I, Luligabi1, seen the feature on or the mod its behavior is most similar to Coxinha Utilities'.
+As said on the mod's description, all of this mod's content is unoriginal and could only exist due to the previous work of others. As such, this page is dedicated to attributing where the idea came from. Attribution is given to either the first mod I, Luligabi1, has seen the feature on or the mod its behavior is most similar to Coxinha Utilities' implementation.
 
 **Last Updated:** July 11th, 2022 (version 1.4+1.18.2)
 
